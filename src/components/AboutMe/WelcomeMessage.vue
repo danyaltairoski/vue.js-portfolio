@@ -1,6 +1,6 @@
 <template>
     <div class="welcome-container">
-      <a class="CVButton" target='_blank' rel="noopener noreferrer" href="https://drive.google.com/file/d/1wJQKMlE3svGTa0E5667AZBZZJLNDm7zg/view?usp=sharing">
+      <a class="CVButton" target='_blank' rel="noopener noreferrer" href="https://drive.google.com/file/d/1E8pcMmnXkUzUh6M4p1SynpoiRIeD4slD/view?usp=sharing">
           <p class="btn-text">Download Resume</p>
       </a>
       <div class="gradient-wrap">
