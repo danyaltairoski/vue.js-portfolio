@@ -1,0 +1,46 @@
+HOW TO REACTIVATE THE NOTES SECTION
+
+The notes page and its data are still in the project. To make the section
+available again, follow these steps.
+
+1. Re-enable the route in src/main.js
+
+Uncomment the MyNotes import and the /notes route:
+
+  import MyNotes from './components/MyNotes.vue';
+
+  { path: '/notes', component: MyNotes},
+
+2. Add Notes back to both navigation menus
+
+In src/components/NavBar.vue and src/components/MobileNavMenu.vue, uncomment
+the Notes menu item inside menuItems:
+
+  { label: 'Notes', link: '/notes' },
+
+3. Add or update the notes to display
+
+Edit the "notes" array in src/content/content.json. Each note uses these
+fields:
+
+  "CourseCode": "COURSE CODE",
+  "CourseTitle": "Course or notes title",
+  "link": "URL for the notes",
+  "yt": "URL for the YouTube link"
+
+NoteCard.vue reads this array and MyNotes.vue displays the notes page. Keep the
+field names as shown so the existing page can display the entries and links.
+
+4. Optionally mention notes on the welcome page
+
+If you want the front-page description to mention notes again, edit the
+"WelcomeMessage" value in src/content/content.json.
+
+5. Run the site locally
+
+From the repository root, run:
+
+  cd portfolio
+  npm run serve
+
+Open the localhost URL printed in the terminal, usually http://localhost:8080.

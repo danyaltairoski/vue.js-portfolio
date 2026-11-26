@@ -5,7 +5,6 @@
   <div id="app">
     <router-link to="/"></router-link>{{ ' ' }}
     <router-link to="/portfolio"></router-link>{{ ' ' }}
-    <router-link to="/notes"></router-link>
 
     <router-view class="router-view"
     v-slot="{Component}">

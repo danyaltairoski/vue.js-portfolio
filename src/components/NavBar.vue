@@ -54,7 +54,7 @@ export default {
       menuItems: [
         { label: 'About Me', link: '/' },
         { label: 'Portfolio', link: '/portfolio' },
-        { label: 'Notes', link: '/notes' },
+        // Restore when reactivating the notes route: { label: 'Notes', link: '/notes' },
         { label: 'Blog', link: 'https://medium.com/@danyaltairoski' }
       ],
       isMobile: false,
